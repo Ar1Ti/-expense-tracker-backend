@@ -19,7 +19,10 @@ import com.expensetracker.dto.DashboardResponse;
 import com.expensetracker.entity.Transaction;
 import com.expensetracker.service.TransactionService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://expense-tracker-frontend-rose-sigma.vercel.app"
+	})
 @RestController
 @RequestMapping("/api/transactions")
 public class TransactionController {

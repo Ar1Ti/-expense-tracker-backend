@@ -18,7 +18,10 @@ import com.expensetracker.dto.UserResponse;
 import com.expensetracker.entity.User;
 import com.expensetracker.service.UserService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://expense-tracker-frontend-rose-sigma.vercel.app"
+	})
 @RestController
 @RequestMapping("/api/users")
 public class UserController {
