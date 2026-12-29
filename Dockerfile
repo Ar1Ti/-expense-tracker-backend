@@ -6,7 +6,7 @@ WORKDIR /app
 
 COPY . .
 
-RUN mvn -B -DskipTests clean package
+RUN mvn -B -s .mvn/settings.xml -DskipTests clean package
 
 # Run stage
 FROM eclipse-temurin:25-jre-noble
